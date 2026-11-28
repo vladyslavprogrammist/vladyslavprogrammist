@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Vladyslav 👋
 
-<!--
-**vladyslavprogrammist/vladyslavprogrammist** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Junior C++ Developer
 
-Here are some ideas to get you started:
+I'm learning C++ programming and developing my skills step by step.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Currently learning
+- C++
+- Algorithms and Data Structures
+- SQL and Databases
+- Linux
+- Computer Networking
+
+### Background
+- Structural Engineering
+- Vocational Training Instructor
+- Interested in software development and problem-solving
+
+### Goals
+- Improve my C++ programming skills
+- Build practical projects
+- Gain experience in software development
+
+### Connect with me
+- [LinkedIn](https://www.linkedin.com/in/vladyslav-yevtushenko-a56625370/)
+
